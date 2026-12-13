@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# GDNET outputs
+finalFeat/
+result/
+*.pth.tar
+model_best.pth.tar
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

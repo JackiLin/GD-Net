@@ -1,0 +1,41 @@
+# ============================================================
+# GDNET minimal runnable environment
+# Verified: Python 3.8.16 / torch 1.10.1+cu113 / CUDA 11.3
+# ============================================================
+#
+# Install in this order:
+#
+# 1) PyTorch (CUDA 11.3 build; CPU-only will NOT work, code calls .cuda())
+# pip install torch==1.10.1+cu113 torchvision==0.11.2+cu113 \
+#     --extra-index-url https://download.pytorch.org/whl/cu113
+#
+# 2) PyTorch Geometric extensions (must match torch + CUDA version)
+# pip install torch-geometric==2.2.0
+# pip install torch-sparse==0.6.13 torch-scatter==2.0.9 \
+#     torch-cluster==1.6.0 torch-spline-conv==1.2.1 \
+#     -f https://data.pyg.org/whl/torch-1.10.0+cu113.html
+#
+# 3) Remaining dependencies
+# pip install -r requirements.txt
+
+# Core: training pipeline (GDNET.py, pcl/*)
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.10.0
+torch==1.10.1
+torchvision==0.11.2
+torch-geometric==2.2.0
+torch-sparse==0.6.13
+torch-scatter==2.0.9
+torch-cluster==1.6.0
+torch-spline-conv==1.2.1
+
+# Single-cell container (pcl/loader.py)
+scanpy==1.9.2
+anndata==0.8.0
+
+# Gene graph construction (GDNET.py)
+networkx==3.0
+
+# Legacy image augmentation helper (pcl/loader.py imports PIL.ImageFilter)
+Pillow==9.4.0
